@@ -1,16 +1,28 @@
 """Streamlit front end for the Commodity Arrival & Price Volatility tool.
 Run from the project folder:  streamlit run streamlit_app.py"""
-import os
+import os, sqlite3
+os.chdir(os.path.dirname(os.path.abspath(__file__)))  # make file paths work wherever the app is launched from
 import streamlit as st
 import app  # reuses the SQLite + summary functions from app.py
 
 st.set_page_config(page_title="Commodity Price Volatility", layout="wide")
 st.title("Commodity Arrival and Price Volatility")
 
-if not os.path.exists(app.DB):
-    app.load_db()
+def ensure_db():
+    """Build the database if it is missing OR empty (e.g. a failed earlier run)."""
+    try:
+        with app.conn() as c:
+            n = c.execute("SELECT COUNT(*) FROM arrivals").fetchone()[0]
+    except sqlite3.OperationalError:
+        n = 0
+    if n == 0:
+        app.load_db()
 
+ensure_db()
 df = app.all_data()
+if df.empty:
+    st.error("The database has no records. Check that data/cleaned_commodity_data.csv exists.")
+    st.stop()
 tab_dash, tab_view, tab_add, tab_edit, tab_dq = st.tabs(
     ["Dashboard", "View / Filter", "Add", "Update / Delete", "Data quality"])
 

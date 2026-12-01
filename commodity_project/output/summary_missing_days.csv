@@ -1,0 +1,10 @@
+market,commodity,days_reported,days_expected,missing_days,missing_pct
+Nagpur,Onion,52,61,9,14.8
+Nagpur,Potato,56,61,5,8.2
+Nagpur,Tomato,54,61,7,11.5
+Nashik,Onion,46,61,15,24.6
+Nashik,Potato,50,61,11,18.0
+Nashik,Tomato,45,61,16,26.2
+Pune,Onion,58,61,3,4.9
+Pune,Potato,57,61,4,6.6
+Pune,Tomato,57,61,4,6.6

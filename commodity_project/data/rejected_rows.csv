@@ -1,0 +1,29 @@
+date,market,commodity,grade,arrivals_kg,price_per_kg,source_file,reason
+2026-09-13,Pune,Tomato,Medium,10740.3,0.0,market_pune.csv,invalid (<=0 or unrealistic)
+2026-09-16,Pune,Onion,High,12417.6,,market_pune.csv,missing value
+2026-09-30,Pune,Tomato,Low,15111.4,0.0,market_pune.csv,invalid (<=0 or unrealistic)
+2026-10-12,Pune,Tomato,Medium,19837.1,0.0,market_pune.csv,invalid (<=0 or unrealistic)
+2026-10-17,Pune,Onion,High,-6857.4,42.72,market_pune.csv,invalid (<=0 or unrealistic)
+2026-10-22,Pune,Potato,Medium,14493.9,,market_pune.csv,missing value
+2026-10-24,Pune,Potato,Medium,16850.4,,market_pune.csv,missing value
+2026-09-01,Nashik,Tomato,Medium,9322.0,,market_nashik.csv,missing value
+2026-09-04,Nashik,Potato,High,16015.0,,market_nashik.csv,missing value
+2026-09-10,Nashik,Onion,Low,12911.000000000002,,market_nashik.csv,missing value
+2026-09-11,Nashik,Tomato,High,18984.0,,market_nashik.csv,missing value
+2026-09-14,Nashik,Tomato,Medium,-9372.0,25.97,market_nashik.csv,invalid (<=0 or unrealistic)
+2026-09-16,Nashik,Potato,High,7073.999999999999,,market_nashik.csv,missing value
+2026-09-23,Nashik,Onion,Medium,16475.0,0.0,market_nashik.csv,invalid (<=0 or unrealistic)
+2026-09-28,Nashik,Tomato,Medium,-11679.0,22.75,market_nashik.csv,invalid (<=0 or unrealistic)
+2026-10-17,Nashik,Tomato,Medium,17601.0,0.0,market_nashik.csv,invalid (<=0 or unrealistic)
+2026-10-24,Nashik,Tomato,Low,16116.999999999998,,market_nashik.csv,missing value
+2026-09-02,Nagpur,Onion,High,9646.0,,market_nagpur.csv,missing value
+2026-09-05,Nagpur,Onion,Medium,11903.0,,market_nagpur.csv,missing value
+2026-09-12,Nagpur,Potato,Low,-14140.0,22.85,market_nagpur.csv,invalid (<=0 or unrealistic)
+2026-09-14,Nagpur,Onion,Medium,-7850.0,31.34,market_nagpur.csv,invalid (<=0 or unrealistic)
+2026-09-18,Nagpur,Onion,Low,7614.0,,market_nagpur.csv,missing value
+2026-09-21,Nagpur,Tomato,Medium,9278.0,,market_nagpur.csv,missing value
+2026-09-29,Nagpur,Potato,Low,-8611.0,20.43,market_nagpur.csv,invalid (<=0 or unrealistic)
+2026-10-08,Nagpur,Tomato,Low,12456.0,,market_nagpur.csv,missing value
+2026-10-16,Nagpur,Tomato,Low,7121.0,,market_nagpur.csv,missing value
+2026-10-22,Nagpur,Tomato,Medium,12675.0,0.0,market_nagpur.csv,invalid (<=0 or unrealistic)
+2026-10-26,Nagpur,Tomato,Medium,8709.0,,market_nagpur.csv,missing value

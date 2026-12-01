@@ -1,0 +1,13 @@
+{
+  "rows_read": 515,
+  "duplicates_removed": 12,
+  "rows_with_missing_values": 16,
+  "rows_with_invalid_values": 12,
+  "rows_cleaned_saved": 475,
+  "missing_market_days": 74,
+  "missing_market_days_by_market": {
+    "Nagpur": 21,
+    "Nashik": 42,
+    "Pune": 11
+  }
+}
